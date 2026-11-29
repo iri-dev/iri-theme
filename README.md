@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=iri-dev.iri-theme"><img src="https://img.shields.io/badge/Install-VS%20Code%20Marketplace-FF59CB?style=for-the-badge" alt="Install from the VS Code Marketplace"></a>
+  <a href="https://open-vsx.org/extension/iri-dev/iri-theme"><img src="https://img.shields.io/open-vsx/dt/iri-dev/iri-theme?style=for-the-badge&label=Open%20VSX&color=B18AFF" alt="Open VSX downloads"></a>
   <img src="https://img.shields.io/badge/VS%20Code-1.80%2B-9B6BFF?style=for-the-badge" alt="Works with VS Code 1.80 and newer">
   <img src="https://img.shields.io/badge/Free-and%20staying%20free-BB86FC?style=for-the-badge" alt="Free, and staying free">
 </p>
@@ -273,6 +274,8 @@ Prefer something different? Your own settings always take priority, so you can c
 
 1. In VS Code, open the Extensions view (`Ctrl+Shift+X`), search for **iri theme** and click **Install**. You can also install it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=iri-dev.iri-theme).
 2. Press `Ctrl+K` `Ctrl+T` (`Cmd+K` `Cmd+T` on macOS) and pick **iri theme**.
+
+Using Cursor, Windsurf or VSCodium? iri theme is on [Open VSX](https://open-vsx.org/extension/iri-dev/iri-theme) too, so just search for **iri theme** in their extensions view.
 
 Prefer a file? Download **`iri-theme-1.6.5.vsix`** from the [latest release](../../releases/latest), then in the Extensions view open the `…` menu and choose **Install from VSIX…**.
 
