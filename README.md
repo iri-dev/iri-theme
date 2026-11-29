@@ -277,7 +277,7 @@ Prefer something different? Your own settings always take priority, so you can c
 
 Using Cursor, Windsurf or VSCodium? iri theme is on [Open VSX](https://open-vsx.org/extension/iri-dev/iri-theme) too, so just search for **iri theme** in their extensions view.
 
-Prefer a file? Download **`iri-theme-1.6.5.vsix`** from the [latest release](../../releases/latest), then in the Extensions view open the `…` menu and choose **Install from VSIX…**.
+Prefer a file? Download **`iri-theme-1.6.6.vsix`** from the [latest release](../../releases/latest), then in the Extensions view open the `…` menu and choose **Install from VSIX…**.
 
 <details>
 <summary><b>Good to know</b></summary>
