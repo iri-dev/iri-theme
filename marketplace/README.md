@@ -14,7 +14,7 @@
 
 **iri theme** is my own VS Code theme. I designed it for myself, I code in it every day, and now I've made it public so you can use it too.
 
-I wanted VS Code to feel like *mine*: deep violet everywhere, soft pink wherever you interact, and pastel code colours that are easy to read for hours. Purple is my favourite colour and I genuinely think it makes almost anything look better, so I went all in.
+I wanted VS Code to feel like *mine*: deep violet everywhere, soft pink wherever you interact, and pastel code colors that are easy to read for hours. Purple is my favorite color and I genuinely think it makes almost anything look better, so I went all in.
 
 And I didn't stop at the editor. Menus, tabs, buttons, badges, the scrollbar, the cursor, even the terminal: I tuned every corner, one version after another, until the whole window felt like home.
 
@@ -98,13 +98,13 @@ Peek views are framed in pink, so they never get lost in your code.
 
 ### The terminal
 
-All sixteen terminal colours are tuned to the same palette.
+All sixteen terminal colors are tuned to the same palette.
 
-![Terminal colours](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/terminal.png)
+![Terminal colors](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/terminal.png)
 
 ## Every Language
 
-The same calm colours everywhere: violet keywords, peach strings, lime types, cyan functions and gold numbers.
+The same calm colors everywhere: violet keywords, peach strings, lime types, cyan functions and gold numbers.
 
 **Python**
 
@@ -126,11 +126,11 @@ The same calm colours everywhere: violet keywords, peach strings, lime types, cy
 
 ![CSS](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/css.png)
 
-## What Colour Is What?
+## What Color Is What?
 
 ![The iri theme palette](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/brand/palette.png)
 
-| What | Colour | Examples |
+| What | Color | Examples |
 | --- | --- | --- |
 | **Keywords** | Violet `#B18AFF` | `import` `const` `class` `if` `return` |
 | **Strings** | Peach `#FFC39F` | `"hello"` `'iri'` |
@@ -143,11 +143,11 @@ The same calm colours everywhere: violet keywords, peach strings, lime types, cy
 | **Decorators** | Pink `#FF59CB` | `@sealed` `@dataclass` |
 | **Comments** | Muted mauve `#897895`, italic | `// note` |
 
-The full colour guide, including HTML, CSS, JSON, Markdown and every part of the editor, is on [GitHub](https://github.com/iri-dev/iri-theme#what-colour-is-what).
+The full color guide, including HTML, CSS, JSON, Markdown and every part of the editor, is on [GitHub](https://github.com/iri-dev/iri-theme#what-color-is-what).
 
 ## Little Extras
 
-Alongside the colours, iri theme comes with a few finishing touches:
+Alongside the colors, iri theme comes with a few finishing touches:
 
 - **A thin white line cursor** in both the editor and the terminal.
 - **Pill-shaped tabs** in VS Code's Modern UI (where your version has it).
@@ -161,7 +161,7 @@ After installing, press `Ctrl+K` `Ctrl+T` (`Cmd+K` `Cmd+T` on macOS) and pick **
 
 ## Say Hello
 
-If a colour looks off in your favourite language, something clashes, or you just want to tell me you like it, I'd genuinely love to hear from you.
+If a color looks off in your favorite language, something clashes, or you just want to tell me you like it, I'd genuinely love to hear from you.
 
 - Open an [issue on GitHub](https://github.com/iri-dev/iri-theme/issues)
 - Email: [iri.devsupport@gmail.com](mailto:iri.devsupport@gmail.com)
@@ -169,4 +169,4 @@ If a colour looks off in your favourite language, something clashes, or you just
 
 Everything I make stays free. If you'd like to help anyway, there's a [tip jar](https://buymeacoffee.com/iri.dev).
 
-**made with care by [Iri](https://github.com/iri-dev)** · *one person, many ideas* · MIT licence
+**made with care by [Iri](https://github.com/iri-dev)** · *one person, many ideas* · MIT license
