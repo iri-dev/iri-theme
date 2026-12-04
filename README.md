@@ -25,7 +25,7 @@
 
 **iri theme** is my own VS Code theme. I designed it for myself, I code in it every day, and now I've made it public so you can use it too.
 
-I wanted VS Code to feel like *mine*: deep violet everywhere, soft pink wherever you interact, and pastel code colours that are easy to read for hours. Purple is my favourite colour and I genuinely think it makes almost anything look better, so I went all in.
+I wanted VS Code to feel like *mine*: deep violet everywhere, soft pink wherever you interact, and pastel code colors that are easy to read for hours. Purple is my favorite color and I genuinely think it makes almost anything look better, so I went all in.
 
 And I didn't stop at the editor. Menus, tabs, buttons, badges, the scrollbar, the cursor, even the terminal: I tuned every corner, one version after another, until the whole window felt like home.
 
@@ -135,9 +135,9 @@ Pink section names and buttons, soft violet dropdowns.
 
 ### The terminal
 
-All sixteen terminal colours are tuned to the same palette.
+All sixteen terminal colors are tuned to the same palette.
 
-<p align="center"><img src="assets/screenshots/tour/terminal.png" alt="Terminal with iri theme colours"></p>
+<p align="center"><img src="assets/screenshots/tour/terminal.png" alt="Terminal with iri theme colors"></p>
 
 ### Diffs
 
@@ -151,7 +151,7 @@ Soft green for what you added and coral for what you removed.
 
 ## Every Language
 
-The same calm colours everywhere: violet keywords, peach strings, lime types, cyan functions and gold numbers.
+The same calm colors everywhere: violet keywords, peach strings, lime types, cyan functions and gold numbers.
 
 <details open>
 <summary><b>Python, C#, Rust, HTML, CSS, JSON and Markdown</b></summary>
@@ -183,7 +183,7 @@ The same calm colours everywhere: violet keywords, peach strings, lime types, cy
   <img src="assets/brand/divider-bloom-2.svg" alt="" width="100%">
 </p>
 
-## What Colour Is What?
+## What Color Is What?
 
 <p align="center">
   <img src="assets/brand/palette-dots.svg" alt="The iri theme palette: pink, violet, peach, lime, cyan, blue, gold, rose, mauve, deep rose and midnight" width="100%">
@@ -191,7 +191,7 @@ The same calm colours everywhere: violet keywords, peach strings, lime types, cy
 
 ### In code
 
-| | What | Colour | Examples |
+| | What | Color | Examples |
 | :-: | --- | --- | --- |
 | <img src="assets/swatches/b18aff.svg" width="14" height="14"> | **Keywords** | Violet `#B18AFF` | `import` `const` `class` `if` `return` `def` `fn` `public` |
 | <img src="assets/swatches/ffc39f.svg" width="14" height="14"> | **Strings** | Peach `#FFC39F` | `"hello"` `'iri'` and template strings |
@@ -212,7 +212,7 @@ The same calm colours everywhere: violet keywords, peach strings, lime types, cy
 <details>
 <summary><b>In HTML, CSS, JSON and Markdown</b></summary>
 
-| | What | Colour | Examples |
+| | What | Color | Examples |
 | :-: | --- | --- | --- |
 | <img src="assets/swatches/c9a1ff.svg" width="14" height="14"> | **HTML tags** | Light violet `#C9A1FF` | `<header>` `<li>` `<script>` |
 | <img src="assets/swatches/b3a7d5.svg" width="14" height="14"> | **HTML attributes** | Dusty lilac `#B3A7D5` | `class=` `href=` `alt=` |
@@ -234,7 +234,7 @@ The same calm colours everywhere: violet keywords, peach strings, lime types, cy
 <details>
 <summary><b>Around the editor</b></summary>
 
-| | What | Colour |
+| | What | Color |
 | :-: | --- | --- |
 | <img src="assets/swatches/100c19.svg" width="14" height="14"> | **Editor background** | Midnight violet `#100C19` |
 | <img src="assets/swatches/171021.svg" width="14" height="14"> | **Sidebar, panels and status bar** | Deep violet `#171021` |
@@ -262,7 +262,7 @@ The same calm colours everywhere: violet keywords, peach strings, lime types, cy
 
 ## Little Extras
 
-Alongside the colours, iri theme comes with a few finishing touches that make it feel complete:
+Alongside the colors, iri theme comes with a few finishing touches that make it feel complete:
 
 - **A thin white line cursor** in both the editor and the terminal, crisp against the dark violet.
 - **Pill-shaped tabs** in VS Code's Modern UI (where your version has it), so the active tab really stands out.
@@ -294,7 +294,7 @@ Install-Module PSReadLine -Scope CurrentUser -Force
 
 ## Say Hello
 
-If a colour looks off in your favourite language, something clashes, or you just want to tell me you like it, I'd genuinely love to hear from you. Honest feedback helps me make it better.
+If a color looks off in your favorite language, something clashes, or you just want to tell me you like it, I'd genuinely love to hear from you. Honest feedback helps me make it better.
 
 - Open an [issue](../../issues) here
 - Email: [iri.devsupport@gmail.com](mailto:iri.devsupport@gmail.com)
@@ -314,5 +314,5 @@ If a colour looks off in your favourite language, something clashes, or you just
 
 <p align="center">
   <strong>made with care by <a href="https://github.com/iri-dev">Iri</a></strong><br>
-  <sub><em>one person, many ideas</em> · <a href="LICENSE">MIT licence</a></sub>
+  <sub><em>one person, many ideas</em> · <a href="LICENSE">MIT license</a></sub>
 </p>
