@@ -1,0 +1,23 @@
+<idea-plugin>
+    <id>io.github.iri-dev.iri-theme</id>
+    <name>iri theme</name>
+    <version>1.0.0</version>
+    <vendor url="https://github.com/iri-dev">iri</vendor>
+
+    <description><![CDATA[
+<p>My own purple and pink theme, ported from the VS Code version. Deep violet everywhere, pink wherever you interact, and soft pastel syntax colours.</p>
+<p>Built on the Islands look, so it needs a 2025.3 or newer IDE.</p>
+<p><a href="https://github.com/iri-dev/iri-theme">Screenshots and source on GitHub</a></p>
+    ]]></description>
+
+    <change-notes><![CDATA[
+<p>First JetBrains release, ported from iri theme for VS Code.</p>
+    ]]></change-notes>
+
+    <idea-version since-build="253"/>
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="d4ffc431-9e3d-4d80-9e4f-c210f73a4a2a" path="/themes/iri-theme.theme.json"/>
+    </extensions>
+</idea-plugin>

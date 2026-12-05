@@ -5,3 +5,4 @@
 marketplace/**
 assets/**
 !assets/icon.png
+jetbrains/**
