@@ -1,6 +1,6 @@
 # iri theme for JetBrains IDEs
 
-The JetBrains version is generated from the VS Code theme, so colours only ever change in `themes/iri-theme-color-theme.json`.
+The JetBrains version is generated from the VS Code theme, so colors only ever change in `themes/iri-theme-color-theme.json`.
 
 ## Build
 
@@ -14,8 +14,8 @@ That rewrites the files in `jetbrains/plugin` and packs them into `jetbrains/iri
 
 ## What's in the plugin
 
-- `themes/iri-theme.theme.json` colours the IDE. It builds on JetBrains' Islands Dark theme and mostly redefines the named colours Islands uses (tool window background, selection, accent and so on), so everything that uses them turns iri.
-- `themes/iri-theme.xml` is the editor colour scheme: syntax, caret row, selection, search hits, diffs, console and terminal colours.
+- `themes/iri-theme.theme.json` colors the IDE. It builds on JetBrains' Islands Dark theme and mostly redefines the named colors Islands uses (tool window background, selection, accent and so on), so everything that uses them turns iri.
+- `themes/iri-theme.xml` is the editor color scheme: syntax, caret row, selection, search hits, diffs, console and terminal colors.
 - `META-INF/plugin.xml` is the manifest, and `META-INF/pluginIcon.svg` is the sakura logo.
 
 Islands arrived in 2025.3, so the plugin needs a 2025.3 or newer IDE.

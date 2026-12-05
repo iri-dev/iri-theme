@@ -3,7 +3,7 @@
 //   node jetbrains/build.mjs
 //
 // Writes the plugin files to jetbrains/plugin and packs them into jetbrains/iri-theme-<version>.jar.
-// Every colour comes from the VS Code theme, so change colours there and run this again.
+// Every color comes from the VS Code theme, so change colors there and run this again.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
@@ -24,7 +24,7 @@ const vs = JSON.parse(readFileSync(join(root, 'themes', 'iri-theme-color-theme.j
 // Lookups into the VS Code theme. They throw on a missing name so a rename there can't slip through.
 function c(key) {
   const v = vs.colors[key];
-  if (!v) throw new Error(`The VS Code theme has no colour called ${key}`);
+  if (!v) throw new Error(`The VS Code theme has no color called ${key}`);
   return v.toUpperCase();
 }
 function rule(name) {
@@ -34,12 +34,12 @@ function rule(name) {
 }
 function semantic(key) {
   const v = vs.semanticTokenColors[key];
-  if (!v) throw new Error(`The VS Code theme has no semantic colour for ${key}`);
+  if (!v) throw new Error(`The VS Code theme has no semantic color for ${key}`);
   return typeof v === 'string' ? { foreground: v } : { foreground: v.foreground, fontStyle: v.italic ? 'italic' : '' };
 }
 
 // ---------------------------------------------------------------------------------------------
-// Colour helpers
+// Color helpers
 
 const rgba = h => {
   const s = h.replace('#', '');
@@ -48,7 +48,7 @@ const rgba = h => {
 const toHex = rgb => '#' + rgb.map(v => Math.round(Math.min(255, Math.max(0, v))).toString(16).padStart(2, '0')).join('').toUpperCase();
 const alpha = (h, a) => h.slice(0, 7) + a;
 
-// Flattens a see-through colour onto a background. Editor schemes can't do transparency.
+// Flattens a see-through color onto a background. Editor schemes can't do transparency.
 function over(fg, bg) {
   const [r, g, b, a] = rgba(fg);
   const [R, G, B] = rgba(bg);
@@ -56,7 +56,7 @@ function over(fg, bg) {
   return toHex([R + (r - R) * t, G + (g - G) * t, B + (b - B) * t]);
 }
 
-// OKLCH, used to move JetBrains' own grey and blue ramps onto iri's violet greys and roses.
+// OKLCH, used to move JetBrains' own gray and blue ramps onto iri's violet grays and roses.
 const toLinear = v => ((v /= 255) <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
 const fromLinear = v => 255 * (v <= 0.0031308 ? 12.92 * v : 1.055 * Math.max(v, 0) ** (1 / 2.4) - 0.055);
 function toOklch(h) {
@@ -93,12 +93,12 @@ function lerp(points, x) {
   return points.at(-1)[1];
 }
 
-// iri's darkest greys sit a bit lower than JetBrains' and carry a violet tint that fades at both ends.
+// iri's darkest grays sit a bit lower than JetBrains' and carry a violet tint that fades at both ends.
 const LIGHTNESS = [[0, 0], [0.218, 0.191], [0.276, 0.263], [0.329, 0.31], [0.565, 0.565], [0.867, 0.865], [0.979, 0.958], [1, 0.97]];
 const CHROMA = [[0, 0], [0.17, 0.03], [0.26, 0.055], [0.6, 0.06], [0.72, 0.048], [0.87, 0.042], [0.96, 0.025], [1, 0.01]];
 const VIOLET_HUE = 306;
 const ROSE_HUE = 340;
-const violetGrey = h => {
+const violetGray = h => {
   const L = lerp(LIGHTNESS, toOklch(h)[0]);
   return fromOklch(L, lerp(CHROMA, L), VIOLET_HUE);
 };
@@ -108,7 +108,7 @@ const rose = h => {
 };
 
 // The ramps Islands Dark and its parent New UI Dark build everything from.
-const GREY_RAMPS = {
+const GRAY_RAMPS = {
   'gray-10': '#191A1C', 'gray-20': '#212326', 'gray-30': '#26282C', 'gray-40': '#33353B', 'gray-50': '#40434A',
   'gray-60': '#4C4F56', 'gray-70': '#5F6269', 'gray-80': '#73767C', 'gray-90': '#8B8E94', 'gray-100': '#9FA2A8',
   'gray-110': '#B5B7BD', 'gray-120': '#C3C5CB', 'gray-130': '#D1D3D9', 'gray-140': '#DDDFE4', 'gray-150': '#E9EAEE',
@@ -152,7 +152,7 @@ const clear = '#00000000';
 // ---------------------------------------------------------------------------------------------
 // UI theme
 
-// Islands Dark names its colours by role (tool-window-bg, selection-bg-active, ...) and points its
+// Islands Dark names its colors by role (tool-window-bg, selection-bg-active, ...) and points its
 // UI keys at those names. A child theme can redefine the names, so most of the work happens here.
 const roles = {
   'text-default': c('sideBar.foreground'),
@@ -274,12 +274,12 @@ const roles = {
   'icon-disabled': c('editorLineNumber.foreground'),
 };
 
-const colours = {};
-for (const [name, value] of Object.entries(GREY_RAMPS)) colours[name] = violetGrey(value);
-for (const [name, value] of Object.entries(BLUE_RAMPS)) colours[name] = rose(value);
-Object.assign(colours, roles);
+const colors = {};
+for (const [name, value] of Object.entries(GRAY_RAMPS)) colors[name] = violetGray(value);
+for (const [name, value] of Object.entries(BLUE_RAMPS)) colors[name] = rose(value);
+Object.assign(colors, roles);
 
-// Keys set directly: iri's own touches, and places where the parents use fixed greys and blues.
+// Keys set directly: iri's own touches, and places where the parents use fixed grays and blues.
 const scrollbar = {};
 for (const kind of ['', 'Transparent', 'Mac', 'Mac.Transparent']) {
   const p = kind ? `ScrollBar.${kind}` : 'ScrollBar';
@@ -293,21 +293,21 @@ for (const kind of ['', 'Transparent', 'Mac', 'Mac.Transparent']) {
   });
 }
 
-// Every project gets one of nine colours, shown as a glow at the left of the title bar and on the
+// Every project gets one of nine colors, shown as a glow at the left of the title bar and on the
 // project's letter badge. JetBrains' own nine run from orange to teal; these come from iri's syntax
-// colours instead. The glow is the colour at 30% over the window frame, so it stays violet-ish
+// colors instead. The glow is the color at 30% over the window frame, so it stays violet-ish
 // whatever the project gets. The badge letters are white, so the badges sit at a middle lightness.
-const PROJECT_COLOURS = [
+const PROJECT_COLORS = [
   [red, peach], [yellow, peach], [green, yellow], [cyan, blue], [blue, violet],
   [pink, violet], [violet, pink], [cyan, green], [green, cyan],
 ];
 const hueOf = h => toOklch(h)[2];
-const projectColours = {};
-PROJECT_COLOURS.forEach(([start, end], i) => {
+const projectColors = {};
+PROJECT_COLORS.forEach(([start, end], i) => {
   const p = `RecentProject.Color${i + 1}`;
-  projectColours[`${p}.MainToolbarGradientStart`] = over(alpha(start, '4D'), frame);
-  projectColours[`${p}.Avatar.Start`] = fromOklch(0.64, 0.13, hueOf(start));
-  projectColours[`${p}.Avatar.End`] = fromOklch(0.64, 0.13, hueOf(end));
+  projectColors[`${p}.MainToolbarGradientStart`] = over(alpha(start, '4D'), frame);
+  projectColors[`${p}.Avatar.Start`] = fromOklch(0.64, 0.13, hueOf(start));
+  projectColors[`${p}.Avatar.End`] = fromOklch(0.64, 0.13, hueOf(end));
 });
 
 const ui = {
@@ -484,7 +484,7 @@ const ui = {
   'WelcomeScreen.Projects.actions.background': raised,
 
   ...scrollbar,
-  ...projectColours,
+  ...projectColors,
 };
 
 // Checkboxes and radio buttons are drawn from SVGs that read these palette keys.
@@ -506,13 +506,13 @@ const theme = {
   author: 'iri',
   editorScheme: '/themes/iri-theme.xml',
   parentTheme: 'Islands Dark',
-  colors: colours,
+  colors: colors,
   ui,
   icons: { ColorPalette: colorPalette },
 };
 
 // ---------------------------------------------------------------------------------------------
-// Editor colour scheme
+// Editor color scheme
 
 const on = fg => over(fg, editorBg);
 const S = {
@@ -816,10 +816,10 @@ set('DIFF_DELETED', { BACKGROUND: on(c('diffEditor.removedTextBackground')), ERR
 set('DIFF_MODIFIED', { BACKGROUND: on(alpha(blue, '30')), ERROR_STRIPE_COLOR: blue });
 set('DIFF_CONFLICT', { BACKGROUND: on(alpha(yellow, '30')), ERROR_STRIPE_COLOR: yellow });
 
-// Rainbow colours, same order as VS Code's bracket pairs
+// Rainbow colors, same order as VS Code's bracket pairs
 for (let i = 0; i < 5; i++) set(`RAINBOW_COLOR${i}`, { FOREGROUND: c(`editorBracketHighlight.foreground${i + 1}`) });
 
-const schemeColours = {
+const schemeColors = {
   CARET_COLOR: c('editorCursor.foreground'),
   CARET_ROW_COLOR: on(c('editor.lineHighlightBackground')),
   SELECTION_BACKGROUND: on(c('editor.selectionBackground')),
@@ -888,16 +888,16 @@ const schemeColours = {
   FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_PROPERTY_CONFLICTS: c('gitDecoration.conflictingResourceForeground'),
   FILESTATUS_changelistConflict: c('gitDecoration.conflictingResourceForeground'),
 };
-for (const [key, value] of Object.entries(scrollbar)) schemeColours[key] = value;
+for (const [key, value] of Object.entries(scrollbar)) schemeColors[key] = value;
 
-const xmlColour = h => h.replace('#', '');
+const xmlColor = h => h.replace('#', '');
 const ORDER = ['FOREGROUND', 'BACKGROUND', 'FONT_TYPE', 'EFFECT_COLOR', 'EFFECT_TYPE', 'ERROR_STRIPE_COLOR'];
 const byName = (a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
 
 function schemeXml() {
   const out = [`<scheme name="${NAME}" version="142" parent_scheme="Darcula">`, '  <colors>'];
-  for (const [name, value] of Object.entries(schemeColours).sort(byName)) {
-    out.push(`    <option name="${name}" value="${xmlColour(value)}" />`);
+  for (const [name, value] of Object.entries(schemeColors).sort(byName)) {
+    out.push(`    <option name="${name}" value="${xmlColor(value)}" />`);
   }
   out.push('  </colors>', '  <attributes>');
   for (const [name, value] of Object.entries(attributes).sort(byName)) {
@@ -909,7 +909,7 @@ function schemeXml() {
     out.push(`    <option name="${name}">`, '      <value>');
     for (const key of ORDER) {
       if (value[key] === undefined) continue;
-      const v = typeof value[key] === 'number' ? value[key] : xmlColour(value[key]);
+      const v = typeof value[key] === 'number' ? value[key] : xmlColor(value[key]);
       out.push(`        <option name="${key}" value="${v}" />`);
     }
     out.push('      </value>', '    </option>');
@@ -928,7 +928,7 @@ const pluginXml = `<idea-plugin>
     <vendor url="https://github.com/iri-dev">iri</vendor>
 
     <description><![CDATA[
-<p>My own purple and pink theme, ported from the VS Code version. Deep violet everywhere, pink wherever you interact, and soft pastel syntax colours.</p>
+<p>My own purple and pink theme, ported from the VS Code version. Deep violet everywhere, pink wherever you interact, and soft pastel syntax colors.</p>
 <p>Built on the Islands look, so it needs a 2025.3 or newer IDE.</p>
 <p><a href="https://github.com/iri-dev/iri-theme">Screenshots and source on GitHub</a></p>
     ]]></description>
@@ -1034,6 +1034,6 @@ const jarName = `iri-theme-${VERSION}.jar`;
 writeFileSync(join(here, jarName), zip(entries));
 
 const uiCount = Object.keys(ui).length - 1 + Object.keys(ui['*']).length;
-console.log(`Wrote jetbrains/plugin: ${Object.keys(colours).length} named colours, ${uiCount} UI keys, ` +
-  `${Object.keys(schemeColours).length} editor colours, ${Object.keys(attributes).length} syntax keys`);
+console.log(`Wrote jetbrains/plugin: ${Object.keys(colors).length} named colors, ${uiCount} UI keys, ` +
+  `${Object.keys(schemeColors).length} editor colors, ${Object.keys(attributes).length} syntax keys`);
 console.log(`Packed jetbrains/${jarName} (${entries.length} files)`);
