@@ -271,6 +271,16 @@ Alongside the colors, iri theme comes with a few finishing touches that make it 
 
 Prefer something different? Your own settings always take priority, so you can change any of these whenever you like.
 
+## JetBrains IDEs
+
+iri theme is also available for IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion and other JetBrains IDEs (2025.3 and newer), generated from the same palette so both editors match.
+
+<p align="center">
+  <img src="assets/screenshots/jetbrains.png" alt="iri theme in IntelliJ IDEA with the project tree and Java editor">
+  <br>
+  <sub><em>iri theme in IntelliJ IDEA, available on the <a href="https://plugins.jetbrains.com/plugin/37055-iri-theme">JetBrains Marketplace</a></em></sub>
+</p>
+
 ## Try It
 
 1. In VS Code, open the Extensions view (`Ctrl+Shift+X`), search for **iri theme** and click **Install**. You can also install it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=iri-dev.iri-theme).
