@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=iri-dev.iri-theme"><img src="https://img.shields.io/badge/Install-VS%20Code%20Marketplace-FF59CB?style=for-the-badge" alt="Install from the VS Code Marketplace"></a>
   <a href="https://open-vsx.org/extension/iri-dev/iri-theme"><img src="https://img.shields.io/open-vsx/dt/iri-dev/iri-theme?style=for-the-badge&label=Open%20VSX&color=B18AFF" alt="Open VSX downloads"></a>
+  <a href="https://plugins.jetbrains.com/plugin/37055-iri-theme"><img src="https://img.shields.io/jetbrains/plugin/d/37055-iri-theme?style=for-the-badge&label=JetBrains&color=E96BBE" alt="JetBrains Marketplace downloads"></a>
   <img src="https://img.shields.io/badge/VS%20Code-1.80%2B-9B6BFF?style=for-the-badge" alt="Works with VS Code 1.80 and newer">
   <img src="https://img.shields.io/badge/Free-and%20staying%20free-BB86FC?style=for-the-badge" alt="Free, and staying free">
 </p>
@@ -276,6 +277,8 @@ Prefer something different? Your own settings always take priority, so you can c
 2. Press `Ctrl+K` `Ctrl+T` (`Cmd+K` `Cmd+T` on macOS) and pick **iri theme**.
 
 Using Cursor, Windsurf or VSCodium? iri theme is on [Open VSX](https://open-vsx.org/extension/iri-dev/iri-theme) too, so just search for **iri theme** in their extensions view.
+
+Using a JetBrains IDE (IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion and others, 2025.3+)? iri theme is on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37055-iri-theme). Open **Settings → Plugins → Marketplace**, search for **iri theme** and click **Install**, then pick **iri theme** under **Settings → Appearance & Behavior → Appearance**.
 
 Prefer a file? Download **`iri-theme-1.6.7.vsix`** from the [latest release](../../releases/latest), then in the Extensions view open the `…` menu and choose **Install from VSIX…**.
 
