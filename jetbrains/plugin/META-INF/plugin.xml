@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>io.github.iri-dev.iri-theme</id>
     <name>iri theme</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <vendor url="https://github.com/iri-dev">iri</vendor>
 
     <description><![CDATA[
@@ -11,7 +11,7 @@
     ]]></description>
 
     <change-notes><![CDATA[
-<p>First JetBrains release, ported from iri theme for VS Code.</p>
+<p>New plugin description.</p>
     ]]></change-notes>
 
     <idea-version since-build="253"/>

@@ -12,17 +12,17 @@
 
 **pronounced *eye-ree***
 
-**iri theme** is my own VS Code theme. I designed it for myself, I code in it every day, and now I've made it public so you can use it too.
+**iri theme** is my own custom theme. I made it for myself and use it every day, and now it's public so you can use it too.
 
-I wanted VS Code to feel like *mine*: deep violet everywhere, soft pink wherever you interact, and pastel code colors that are easy to read for hours. Purple is my favorite color and I genuinely think it makes almost anything look better, so I went all in.
+I wanted a dark violet editor with pink on the things you click, and pastel code colors that are easy to read. Purple is my favorite color, so there's a lot of it.
 
-And I didn't stop at the editor. Menus, tabs, buttons, badges, the scrollbar, the cursor, even the terminal: I tuned every corner, one version after another, until the whole window felt like home.
+The menus, tabs, buttons, badges, scrollbar, cursor and terminal are themed too.
 
 ![A quick look around iri theme in VS Code](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/demo.png)
 
-## Every Little Detail
+## Screenshots
 
-Every picture here is a real screenshot of VS Code with iri theme turned on.
+These were all taken in VS Code with iri theme turned on.
 
 ### The Welcome screen
 
@@ -30,7 +30,7 @@ Pink buttons to open or clone a project, a pink Sign In button, and soft violet 
 
 ![Welcome screen](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/welcome.png)
 
-### Sidebar icons that glow
+### Sidebar icons
 
 Hover over any icon in the sidebar and it lights up pink on a deep rose tile. The one you're using stays pink.
 
@@ -38,73 +38,73 @@ Hover over any icon in the sidebar and it lights up pink on a deep rose tile. Th
 
 ### The Extensions view
 
-Pink Install buttons, a pink outline on the search box and pink badges, so even browsing for extensions feels like part of the theme.
+Pink Install buttons and badges, and a pink outline on the search box.
 
 <p align="center"><img src="https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/extensions-view.png" alt="Extensions view with pink Install buttons" width="480"></p>
 
-### Menus that bloom
+### Menus
 
-Plum menus with a rose border. Hover any item and it blushes berry.
+Plum menus with a rose border. The item you hover turns berry.
 
 ![File menu with a rose border](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/file-menu.png)
 
-### A pink outline on hover
+### Menu bar
 
-Point at File, Edit, Terminal or any other menu and it picks up a soft pink outline.
+Point at File, Edit, Terminal or any other menu and it gets a soft pink outline.
 
 ![Menu hovered with a pink outline](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/menubar-hover.png)
 
-### A scrollbar that lights up
+### Scrollbar
 
-Soft pink while it rests, bright pink the moment you reach for it. The minimap glows too.
+Soft pink normally, bright pink when you hover. The minimap does the same.
 
 ![Scrollbar resting, hovered, and the minimap hovered](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/scrollbar.png)
 
-### Pink where you interact
+### Source control
 
-Buttons, badges and focus outlines are all pink. The commit button, the change count on the sidebar and the box you're typing in all catch your eye.
+The commit button, the change count on the sidebar and the outline around the message box are pink.
 
 ![Source control with the pink commit button and badge](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/source-control.png)
 
 ### Notifications
 
-Even pop-ups match, with pink buttons and a pink progress bar.
+Pink buttons and a pink progress bar.
 
 ![Notifications with pink buttons](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/notifications.png)
 
 ### Command palette
 
-The same plum as the menus, with berry highlights as you move through the list.
+Same plum as the menus, with the selected row in berry.
 
 ![Command palette](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/command-palette.png)
 
-### Find that sparkles
+### Find
 
-Every match glows pink in the editor and right down the minimap.
+Matches are pink in the editor and on the minimap.
 
 ![Find with pink matches](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/find.png)
 
 ### Autocomplete
 
-The letters you've typed light up pink in every suggestion.
+The letters you've typed show in pink in the suggestions.
 
 ![Autocomplete](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/autocomplete.png)
 
 ### Peek
 
-Peek views are framed in pink, so they never get lost in your code.
+Peek views have a pink border.
 
 ![Peek definition](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/peek.png)
 
 ### The terminal
 
-All sixteen terminal colors are tuned to the same palette.
+All 16 terminal colors use the same palette.
 
 ![Terminal colors](https://raw.githubusercontent.com/iri-dev/iri-theme/main/assets/screenshots/tour/terminal.png)
 
-## Every Language
+## Languages
 
-The same calm colors everywhere: violet keywords, peach strings, lime types, cyan functions and gold numbers.
+Keywords are violet, strings peach, types lime, functions cyan and numbers gold.
 
 **Python**
 
@@ -145,15 +145,15 @@ The same calm colors everywhere: violet keywords, peach strings, lime types, cya
 
 The full color guide, including HTML, CSS, JSON, Markdown and every part of the editor, is on [GitHub](https://github.com/iri-dev/iri-theme#what-color-is-what).
 
-## Little Extras
+## Extras
 
-Alongside the colors, iri theme comes with a few finishing touches:
+The theme also changes a few settings:
 
-- **A thin white line cursor** in both the editor and the terminal.
+- **A thin white line cursor** in the editor and the terminal.
 - **Pill-shaped tabs** in VS Code's Modern UI (where your version has it).
-- **A slimmer horizontal scrollbar** that stays out of your way.
+- **A slimmer horizontal scrollbar.**
 
-Your own settings always take priority, so you can change any of these whenever you like.
+Your own settings override these.
 
 ## Turn It On
 
@@ -161,7 +161,7 @@ After installing, press `Ctrl+K` `Ctrl+T` (`Cmd+K` `Cmd+T` on macOS) and pick **
 
 ## Say Hello
 
-If a color looks off in your favorite language, something clashes, or you just want to tell me you like it, I'd genuinely love to hear from you.
+If a color looks off in a language you use, or you just want to tell me you like it, send me a message.
 
 - Open an [issue on GitHub](https://github.com/iri-dev/iri-theme/issues)
 - Email: [iri.devsupport@gmail.com](mailto:iri.devsupport@gmail.com)

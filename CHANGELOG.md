@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.8
+
+- Rewrote the store page and description.
+
 ## 1.6.7
 
 - Tidied up the wording in the store description and README.
@@ -21,4 +25,3 @@
 ## 1.6.3
 
 - First public release on the VS Code Marketplace.
-- Deep violet everywhere, pink wherever you interact, and soft pastel syntax colors, tuned over lots of private versions before this one.

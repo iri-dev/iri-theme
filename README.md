@@ -24,11 +24,11 @@
   <strong>pronounced <em>eye-ree</em></strong>
 </p>
 
-**iri theme** is my own VS Code theme. I designed it for myself, I code in it every day, and now I've made it public so you can use it too.
+**iri theme** is my own custom theme for VS Code and JetBrains IDEs. I made it for myself and use it every day, and now it's public so you can use it too.
 
-I wanted VS Code to feel like *mine*: deep violet everywhere, soft pink wherever you interact, and pastel code colors that are easy to read for hours. Purple is my favorite color and I genuinely think it makes almost anything look better, so I went all in.
+I wanted a dark violet editor with pink on the things you click, and pastel code colors that are easy to read. Purple is my favorite color, so there's a lot of it.
 
-And I didn't stop at the editor. Menus, tabs, buttons, badges, the scrollbar, the cursor, even the terminal: I tuned every corner, one version after another, until the whole window felt like home.
+The menus, tabs, buttons, badges, scrollbar, cursor and terminal are themed too.
 
 <p align="center">
   <img src="assets/screenshots/demo.png" alt="Animated tour of iri theme in VS Code: menus, scrollbar, command palette, find and source control">
@@ -40,91 +40,91 @@ And I didn't stop at the editor. Menus, tabs, buttons, badges, the scrollbar, th
   <img src="assets/brand/divider-bloom-2.svg" alt="" width="100%">
 </p>
 
-## Every Little Detail
+## Screenshots
 
-Every picture here is a real screenshot of VS Code with iri theme turned on.
+These were all taken in VS Code with iri theme turned on.
 
 ### The Welcome screen
 
-The first thing you see. Pink buttons to open or clone a project, a pink Sign In button, and soft violet cards for the walkthroughs.
+Pink buttons to open or clone a project, a pink Sign In button, and soft violet cards for the walkthroughs.
 
 <p align="center"><img src="assets/screenshots/tour/welcome.png" alt="VS Code Welcome screen in iri theme"></p>
 
-### Sidebar icons that glow
+### Sidebar icons
 
-Hover over any icon in the sidebar and it lights up pink on a deep rose tile. The one you're using stays pink, so you always know where you are.
+Hover over any icon in the sidebar and it lights up pink on a deep rose tile. The one you're using stays pink.
 
 <p align="center"><img src="assets/screenshots/tour/sidebar-hover.png" alt="Sidebar icons lighting up pink one by one on hover"></p>
 
 ### The Extensions view
 
-Pink Install buttons, a pink outline on the search box and pink badges, so even browsing for extensions feels like part of the theme.
+Pink Install buttons and badges, and a pink outline on the search box.
 
 <p align="center"><img src="assets/screenshots/tour/extensions-view.png" alt="Extensions view with pink Install buttons" width="480"></p>
 
-### Menus that bloom
+### Menus
 
-Plum menus with a rose border. Hover any item and it blushes berry.
+Plum menus with a rose border. The item you hover turns berry.
 
 <p align="center"><img src="assets/screenshots/tour/file-menu.png" alt="File menu with a rose border"></p>
 
-### A pink outline on hover
+### Menu bar
 
-Point at File, Edit, Terminal or any other menu and it picks up a soft pink outline, so you always know where you are.
+Point at File, Edit, Terminal or any other menu and it gets a soft pink outline.
 
 <p align="center"><img src="assets/screenshots/tour/menubar-hover.png" alt="Terminal menu hovered with a pink outline"></p>
 
-### A scrollbar that lights up
+### Scrollbar
 
-Soft pink while it rests, bright pink the moment you reach for it. The minimap glows too, so even scrolling feels like part of the theme.
+Soft pink normally, bright pink when you hover. The minimap does the same.
 
 <p align="center"><img src="assets/screenshots/tour/scrollbar.png" alt="Scrollbar resting, hovered, and the minimap hovered"></p>
 
-### Pink where you interact
+### Source control
 
-Buttons, badges and focus outlines are all pink. The commit button, the change count on the sidebar and the box you're typing in all catch your eye.
+The commit button, the change count on the sidebar and the outline around the message box are pink.
 
 <p align="center"><img src="assets/screenshots/tour/source-control.png" alt="Source control with the pink commit button, pink badge and pink focus outline"></p>
 
 ### Notifications
 
-Even pop-ups match, with pink buttons and a pink progress bar.
+Pink buttons and a pink progress bar.
 
 <p align="center"><img src="assets/screenshots/tour/notifications.png" alt="Notifications with pink buttons and a pink progress bar"></p>
 
 ### Command palette
 
-The same plum as the menus, with berry highlights as you move through the list.
+Same plum as the menus, with the selected row in berry.
 
 <p align="center"><img src="assets/screenshots/tour/command-palette.png" alt="Command palette"></p>
 
-### Find that sparkles
+### Find
 
-Every match glows pink in the editor and right down the minimap.
+Matches are pink in the editor and on the minimap.
 
 <p align="center"><img src="assets/screenshots/tour/find.png" alt="Find with pink matches"></p>
 
 ### Search
 
-Results across your whole project, with every match highlighted.
+Search results with the matches highlighted.
 
 <p align="center"><img src="assets/screenshots/tour/search.png" alt="Search across files"></p>
 
 ### Hovers
 
-Tooltips sit on a soft violet card that's easy to read.
+Tooltips have a soft violet background.
 
 <p align="center"><img src="assets/screenshots/tour/hover.png" alt="Hover tooltip"></p>
 
 ### Autocomplete
 
-The letters you've typed light up pink in every suggestion.
+The letters you've typed show in pink in the suggestions.
 
 <p align="center"><img src="assets/screenshots/tour/autocomplete.png" alt="Autocomplete with pink matched letters"></p>
 
 ### Peek
 
-Peek views are framed in pink, so they never get lost in your code.
+Peek views have a pink border.
 
 <p align="center"><img src="assets/screenshots/tour/peek.png" alt="Peek definition with a pink border"></p>
 
@@ -136,13 +136,13 @@ Pink section names and buttons, soft violet dropdowns.
 
 ### The terminal
 
-All sixteen terminal colors are tuned to the same palette.
+All 16 terminal colors use the same palette.
 
 <p align="center"><img src="assets/screenshots/tour/terminal.png" alt="Terminal with iri theme colors"></p>
 
 ### Diffs
 
-Soft green for what you added and coral for what you removed.
+Added lines are soft green and removed lines are coral.
 
 <p align="center"><img src="assets/screenshots/diff.png" alt="Side-by-side diff"></p>
 
@@ -150,9 +150,9 @@ Soft green for what you added and coral for what you removed.
   <img src="assets/brand/divider-bloom.svg" alt="" width="100%">
 </p>
 
-## Every Language
+## Languages
 
-The same calm colors everywhere: violet keywords, peach strings, lime types, cyan functions and gold numbers.
+Keywords are violet, strings peach, types lime, functions cyan and numbers gold.
 
 <details open>
 <summary><b>Python, C#, Rust, HTML, CSS, JSON and Markdown</b></summary>
@@ -261,19 +261,19 @@ The same calm colors everywhere: violet keywords, peach strings, lime types, cya
   <img src="assets/brand/divider-bloom.svg" alt="" width="100%">
 </p>
 
-## Little Extras
+## Extras
 
-Alongside the colors, iri theme comes with a few finishing touches that make it feel complete:
+The theme also changes a few settings:
 
-- **A thin white line cursor** in both the editor and the terminal, crisp against the dark violet.
-- **Pill-shaped tabs** in VS Code's Modern UI (where your version has it), so the active tab really stands out.
-- **A slimmer horizontal scrollbar** that stays out of your way.
+- **A thin white line cursor** in the editor and the terminal.
+- **Pill-shaped tabs** in VS Code's Modern UI (where your version has it).
+- **A slimmer horizontal scrollbar.**
 
-Prefer something different? Your own settings always take priority, so you can change any of these whenever you like.
+Your own settings override these.
 
 ## JetBrains IDEs
 
-iri theme is also available for IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion and other JetBrains IDEs (2025.3 and newer), generated from the same palette so both editors match.
+iri theme is also available for IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion and other JetBrains IDEs (2025.3 and newer). It uses the same colors as the VS Code version.
 
 <p align="center">
   <img src="assets/screenshots/jetbrains.png" alt="iri theme in IntelliJ IDEA with the project tree and Java editor">
@@ -290,7 +290,7 @@ Using Cursor, Windsurf or VSCodium? iri theme is on [Open VSX](https://open-vsx.
 
 Using a JetBrains IDE (IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion and others, 2025.3+)? iri theme is on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37055-iri-theme). Open **Settings → Plugins → Marketplace**, search for **iri theme** and click **Install**, then pick **iri theme** under **Settings → Appearance & Behavior → Appearance**.
 
-Prefer a file? Download **`iri-theme-1.6.7.vsix`** from the [latest release](../../releases/latest), then in the Extensions view open the `…` menu and choose **Install from VSIX…**.
+Prefer a file? Download the `.vsix` from the [latest release](../../releases/latest), then in the Extensions view open the `…` menu and choose **Install from VSIX…**.
 
 <details>
 <summary><b>Good to know</b></summary>
@@ -307,7 +307,7 @@ Install-Module PSReadLine -Scope CurrentUser -Force
 
 ## Say Hello
 
-If a color looks off in your favorite language, something clashes, or you just want to tell me you like it, I'd genuinely love to hear from you. Honest feedback helps me make it better.
+If a color looks off in a language you use, or you just want to tell me you like it, send me a message.
 
 - Open an [issue](../../issues) here
 - Email: [iri.devsupport@gmail.com](mailto:iri.devsupport@gmail.com)

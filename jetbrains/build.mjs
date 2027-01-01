@@ -10,8 +10,8 @@ import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { deflateRawSync, crc32 } from 'node:zlib';
 
-const VERSION = '1.0.0';
-const CHANGE_NOTES = '<p>First JetBrains release, ported from iri theme for VS Code.</p>';
+const VERSION = '1.0.1';
+const CHANGE_NOTES = '<p>New plugin description.</p>';
 const PLUGIN_ID = 'io.github.iri-dev.iri-theme';
 const THEME_ID = 'd4ffc431-9e3d-4d80-9e4f-c210f73a4a2a'; // never change this, IDEs remember the theme by it
 const NAME = 'iri theme';
