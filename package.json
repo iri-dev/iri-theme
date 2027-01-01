@@ -1,7 +1,7 @@
 {
   "name": "iri-theme",
   "displayName": "iri theme",
-  "description": "My own custom purple and pink theme for VS Code. Deep violet everywhere, pink wherever you interact, and soft pastel syntax colors.",
+  "description": "My own custom purple and pink theme. Deep violet everywhere, pink wherever you interact, and soft pastel syntax colors.",
   "version": "1.6.7",
   "publisher": "iri-dev",
   "license": "MIT",
